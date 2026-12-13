@@ -1,6 +1,6 @@
-# Arbitrage Desk V3 — Cloudflare Worker build
+# Arbitrage Desk V3 — Cloudflare Worker build 0.9.13
 
-This repository layout serves the existing static app through Cloudflare Workers Static Assets and moves the public Kalshi market-data proxy to `src/index.js`.
+This repository serves the static app through Cloudflare Workers Static Assets. The Worker proxies public Kalshi market data and Polymarket US event data. Polymarket markets are taken from each parent event's nested `markets` array, and links are built only from the parent event's verified `slug`; no market-slug fallback is used.
 
 ## Cloudflare setup
 - Framework preset: None (if asked)
